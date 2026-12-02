@@ -1,0 +1,6 @@
+{
+  "name": "Wings of Iron: ODM Chronicles",
+  "description": "High-speed 3D Omni-Directional Mobility Gear action game featuring dual-hook grapple physics, velocity-scaled Titan nape combat, a 4-chapter story timeline, and gear upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
